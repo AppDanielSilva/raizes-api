@@ -1,0 +1,15 @@
+[ {
+  "id" : 1,
+  "nome" : "Maria",
+  "cpf" : null,
+  "email" : null,
+  "telefone" : null,
+  "pontosFidelidade" : null
+}, {
+  "id" : 2,
+  "nome" : "Daniel",
+  "cpf" : null,
+  "email" : null,
+  "telefone" : null,
+  "pontosFidelidade" : null
+} ]
